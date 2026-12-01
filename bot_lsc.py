@@ -276,7 +276,7 @@ async def setup_suporte(interaction: discord.Interaction):
     if not interaction.user.guild_permissions.administrator:
         await interaction.response.send_message("Só admin pode usar isso.", ephemeral=True)
         return
-    embed = discord.Embed(title="🎧 SUPPORT - SUPREME COMMAND", description="Precisa de ajuda?\n\nClique no botão abaixo para abrir um ticket e falar com a staff.", color=0x2b2d31)
+    embed = discord.Embed(title="🎧 SUPPORT - SUPREME COMMAND", description="Need help? Click the button below to open a ticket and speak with the staff.", color=0x2b2d31)
     await interaction.response.send_message(embed=embed, view=TicketView())
     await interaction.channel.send("Painel criado! Agora testa o botão acima.")
 
