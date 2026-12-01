@@ -61,7 +61,7 @@ class NickModal(discord.ui.Modal, title="Definir meu Nick"):
         try:
             canal = discord.utils.get(guild.text_channels, name="boas-vindas")
             if canal:
-                embed = discord.Embed(title="🎉 NOVO COMANDANTE NA ÁREA!", description=f"{member.mention} acabou de entrar para o Servidor! Nick no Call of War: {nick}\n\nDeem boas-vindas para ele! ⚔️", color=0xFFD700)
+                embed = discord.Embed(title="🎉 NEW COMMANDER IN THE HOUSE!", description=f"{member.mention} just joined the server! Nick no Call of War: {nick}\n\nDeem Give him a warm welcome! ⚔️", color=0xFFD700)
                 await canal.send(embed=embed)
         except:
             pass
@@ -103,8 +103,8 @@ async def on_member_join(member):
         return
     try:
         embed = discord.Embed(
-            title="👋 Bem-vindo Comandante!",
-            description="Antes de entrar, qual seu nick no Call of War? Clique no botão abaixo e digite seu nick. Seu nome aqui no Discord vai mudar automaticamente.",
+            title="👋 Welcome, Commander.!",
+            description="Before you join, what is your Call of War username? Click the button below and enter your username. Your name here on Discord will change automatically.",
             color=0xFFD700
         )
         await member.send(embed=embed, view=DefinirNickView())
@@ -276,7 +276,7 @@ async def setup_suporte(interaction: discord.Interaction):
     if not interaction.user.guild_permissions.administrator:
         await interaction.response.send_message("Só admin pode usar isso.", ephemeral=True)
         return
-    embed = discord.Embed(title="🎧 SUPORTE - LIGA SUPREMO", description="Precisa de ajuda?\n\nClique no botão abaixo para abrir um ticket e falar com a staff.", color=0x2b2d31)
+    embed = discord.Embed(title="🎧 SUPPORT - SUPREME COMMAND", description="Precisa de ajuda?\n\nClique no botão abaixo para abrir um ticket e falar com a staff.", color=0x2b2d31)
     await interaction.response.send_message(embed=embed, view=TicketView())
     await interaction.channel.send("Painel criado! Agora testa o botão acima.")
 
