@@ -59,7 +59,7 @@ class NickModal(discord.ui.Modal, title="Definir meu Nick"):
         except:
             pass
         try:
-            canal = discord.utils.get(guild.text_channels, name="boas-vindas")
+            canal = discord.utils.get(guild.text_channels, name="welcome")
             if canal:
                 embed = discord.Embed(title="🎉 NEW COMMANDER IN THE HOUSE!", description=f"{member.mention} just joined the server! Nick no Call of War: {nick}\n\nDeem Give him a warm welcome! ⚔️", color=0xFFD700)
                 await canal.send(embed=embed)
