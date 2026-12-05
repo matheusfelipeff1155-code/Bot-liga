@@ -80,7 +80,7 @@ class RegrasView(discord.ui.View):
 
     @discord.ui.button(label="✅ Li e Concordo", style=discord.ButtonStyle.success, custom_id="li_e_concordo")
     async def concordo(self, interaction: discord.Interaction, button: discord.ui.Button):
-        cargo = discord.utils.get(interaction.guild.roles, name="Registrado")
+        cargo = discord.utils.get(interaction.guild.roles, name="Registered")
         if not cargo:
             await interaction.response.send_message("Cargo 'Registered' não encontrado. Fala com um ADM!", ephemeral=True)
             return
