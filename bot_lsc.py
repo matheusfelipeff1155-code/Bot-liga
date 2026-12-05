@@ -82,7 +82,7 @@ class RegrasView(discord.ui.View):
     async def concordo(self, interaction: discord.Interaction, button: discord.ui.Button):
         cargo = discord.utils.get(interaction.guild.roles, name="Registrado")
         if not cargo:
-            await interaction.response.send_message("Cargo 'Registrado' não encontrado. Fala com um ADM!", ephemeral=True)
+            await interaction.response.send_message("Cargo 'Registered' não encontrado. Fala com um ADM!", ephemeral=True)
             return
         await interaction.user.add_roles(cargo)
         await interaction.response.send_message("Bem-vindo à Liga! Você aceitou as regras e ganhou o cargo **Registrado** ✅", ephemeral=True)
