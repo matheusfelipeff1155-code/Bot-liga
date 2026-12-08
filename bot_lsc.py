@@ -488,16 +488,16 @@ def montar_embed(d):
     reg = d.get('regiao', 'Europa')
     cor_regiao = "🟠" if "Africa" in reg else "🟢" if "Europa" in reg else "🔵" if "Amer" in reg else "🔴" if "Oriental" in reg else "🟣"
     texto += f"Região : {cor_regiao} {d.get('regiao', 'Europa')}\n"
-    texto += f"➔ Sua vez, <@{cap_vez}>! ({d['times'][time_vez]})\n"
-    texto += f"*Selecione uma nação disponível no menu abaixo:*\n\n"
+    texto += f"➔ Your time, <@{cap_vez}>! ({d['times'][time_vez]})\n"
+    texto += f"*Select a nation available from the menu below:*\n\n"
 
     for i in range(2):
         cor = "🔵" if i == 0 else "🔴"
-        cargo = "(Mandante)" if i == 0 else "(Visitante)"
+        cargo = "(Mastermind)" if i == 0 else "(Visitor)"
         texto += f"{cor} **{d['times'][i]} {cargo}**\n"
         texto += f"[<:trigo:1574290027779989615> | <:ferro:1574290052152954890> | <:petroleo:1574290098889953440> ]\n"
         if not d["picks"][i]:
-            texto += "*Nenhuma nação ainda*\n"
+            texto += "*No nation yet*\n"
         for p in d["picks"][i]:
             texto += f"{p['stats']} - {p['bandeira']} {p['nome']}\n"
         texto += "\n"
