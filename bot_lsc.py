@@ -598,7 +598,7 @@ async def draft_asia_ocidental(interaction: discord.Interaction, time_a: str, ti
         "turno": 0,
         "timer_task": None,
         "regiao": "Asia Ocidental",
-        "imagem": "https://cdn.discordapp.com/attachments/1569082136101785654/1574135455316840589/areas_map_focus_cmtowb2590002ob1s49kmjpl7_3_1788676275146.jpg?ex=6b048b62&is=6b0339e2&hm=906e9cd7fce460016a4f1da48c11acb22b26197e2f55246321542d34a3af96bd&"
+        "imagem": "https://cdn.discordapp.com/attachments/1568758964961677424/1579724089956900936/IMG-20261208-WA0006.jpg?ex=6b18e034&is=6b178eb4&hm=1184800bc24d69916cd527c81b13a565b4035c9b15e0c8492d7c2b4e286e432a&"
     }
     await interaction.response.send_message(embed=montar_embed(drafts[draft_id]), view=DraftView(draft_id))
     drafts[draft_id]["timer_task"] = asyncio.create_task(timer_draft(draft_id, interaction))
@@ -614,7 +614,7 @@ async def draft_asia_oriental(interaction: discord.Interaction, time_a: str, tim
         "turno": 0,
         "timer_task": None,
         "regiao": "Asia Oriental",
-        "imagem": "https://cdn.discordapp.com/attachments/1569082136101785654/1574169796298412182/areas_map_focus_cmtowb2590002ob1s49kmjpl7_4_1793943783827-1.jpg?ex=6b04ab5e&is=6b0359de&hm=b0ac37492a71a1b5f3dab5e55543bb2ed4d5d4eee0f7ecba5c2018b8304337f6&"
+        "imagem": "https://cdn.discordapp.com/attachments/1568758964961677424/1579724543373738196/IMG-20261208-WA0007.jpg?ex=6b18e0a1&is=6b178f21&hm=cd0df041da8ddad02d4a68fce588a0e0cb0be85c13b32175cead88dd9cbaacd4&"
     }
     await interaction.response.send_message(embed=montar_embed(drafts[draft_id]), view=DraftView(draft_id))
     drafts[draft_id]["timer_task"] = asyncio.create_task(timer_draft(draft_id, interaction))
@@ -630,7 +630,7 @@ async def draft_americas(interaction: discord.Interaction, time_a: str, time_b: 
         "turno": 0,
         "timer_task": None,
         "regiao": "Americas",
-        "imagem": "https://cdn.discordapp.com/attachments/1569082136101785654/1574192474908528720/areas_map_focus_cmtowb2590002ob1s49kmjpl7_0_1788671212452-1.jpg?ex=6b04c07d&is=6b036efd&hm=3cd7afd8fdaec73f425327e35bc521147bdf6e1b9de8cc97f4b450a5999def8e&"
+        "imagem": "https://cdn.discordapp.com/attachments/1568758964961677424/1579723612057763950/IMG-20261208-WA0005.jpg?ex=6b18dfc2&is=6b178e42&hm=9e2bddaf861884ce0aa567ffcc6c6042cf0050e2ff66a2d35a2d12ef0126621e&"
     }
     await interaction.response.send_message(embed=montar_embed(drafts[draft_id]), view=DraftView(draft_id))
     drafts[draft_id]["timer_task"] = asyncio.create_task(timer_draft(draft_id, interaction)) 
@@ -646,7 +646,7 @@ async def draft_africa(interaction: discord.Interaction, time_a: str, time_b: st
         "turno": 0,
         "timer_task": None,
         "regiao": "Africa",
-        "imagem": "https://cdn.discordapp.com/attachments/1569082136101785654/1574200915961847928/areas_map_focus_cmtowb2590002ob1s49kmjpl7_2_1788676250699.jpg?ex=6b04c859&is=6b0376d9&hm=83cc86eb53b6f4501ccac18c228cee8df08e80d8480f601db8431f45d76a4581&"
+        "imagem": "https://cdn.discordapp.com/attachments/1568758964961677424/1579722924288385076/IMG-20261208-WA0012.jpg?ex=6b18df1e&is=6b178d9e&hm=63288107f9b6b607ddbf746f7337ec2a279247ac1e57fa5ff708e66fc052f67c&"
     }
     await interaction.response.send_message(embed=montar_embed(drafts[draft_id]), view=DraftView(draft_id))
     drafts[draft_id]["timer_task"] = asyncio.create_task(timer_draft(draft_id, interaction))
@@ -672,7 +672,7 @@ async def draft_europa(interaction: discord.Interaction, time_a: str, time_b: st
         "turno": 0,
         "timer_task": None,
         "regiao": "Europa",
-        "imagem": "https://cdn.discordapp.com/attachments/1569082136101785654/1573198989615169607/Screenshot_20261112-185316.Discord2.jpg?ex=6b046efb&is=6b031d7b&hm=f27e5fb26865cf6b55b3e4a79ef54620c8ee98535832ac841c0530433e172e0e&"
+        "imagem": "https://cdn.discordapp.com/attachments/1568758964961677424/1579721243576373308/IMG-20261208-WA0004.jpg?ex=6b18dd8e&is=6b178c0e&hm=f62733d4c013c61e097be9ecdee5c6ffef6261a53d76b782201b0947bb3cae0e&"
     }
     await interaction.response.send_message(embed=montar_embed(drafts[draft_id]), view=DraftView(draft_id))
     drafts[draft_id]["timer_task"] = asyncio.create_task(timer_draft(draft_id, interaction))
