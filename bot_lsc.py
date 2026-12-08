@@ -502,9 +502,9 @@ def montar_embed(d):
             texto += f"{p['stats']} - {p['bandeira']} {p['nome']}\n"
         texto += "\n"
 
-    embed = discord.Embed(title="Draft de Nações", description=texto, color=0x2B2D31)
+    embed = discord.Embed(title="Nations draft", description=texto, color=0x2B2D31)
     embed.set_image(url=d.get("imagem", MAPA_URL))
-    embed.set_footer(text=f"Pick {turno+1}/{len(d['ordem'])} | Você tem 5 min ou auto-pick")
+    embed.set_footer(text=f"Pick {turno+1}/{len(d['ordem'])} |")
     return embed
 
 class DraftSelect(discord.ui.Select):
@@ -512,12 +512,12 @@ class DraftSelect(discord.ui.Select):
         self.draft_id = draft_id
         d = drafts[draft_id]
         options = [discord.SelectOption(label=p["nome"], description=f"{p['stats']}", value=p["nome"], emoji=p["bandeira"]) for p in d["pool"]]
-        super().__init__(placeholder="Selecione uma nação", options=options, min_values=1, max_values=1)
+        super().__init__(placeholder="Select a nation", options=options, min_values=1, max_values=1)
 
     async def callback(self, interaction: discord.Interaction):
         d = drafts.get(self.draft_id)
         if not d:
-            await interaction.response.send_message("Draft encerrado.", ephemeral=True)
+            await interaction.response.send_message("draft closed.", ephemeral=True)
             return
         time_vez = d["ordem"][d["turno"]]
         if interaction.user.id != d["capitaes"][time_vez]:
@@ -533,11 +533,11 @@ class DraftSelect(discord.ui.Select):
 
         # FIM DO DRAFT
         if d["turno"] >= len(d["ordem"]):
-            texto_final = "🏁 **DRAFT FINALIZADO!**\n\n"
+            texto_final = "🏁 **DRAFT CLOSED!**\n\n"
             for i in range(2):
                 lista = ", ".join([f"{p['bandeira']} {p['nome']}" for p in d["picks"][i]])
                 texto_final += f"**{d['times'][i]}:** {lista}\n"
-            embed_final = discord.Embed(title="Draft de Nações - Finalizado", description=texto_final, color=0x00FF00)
+            embed_final = discord.Embed(title="Nations draft- Closed", description=texto_final, color=0x00FF00)
             embed_final.set_image(url=d.get("imagem", MAPA_URL))
             await interaction.response.edit_message(embed=embed_final, view=None)
             del drafts[self.draft_id]
